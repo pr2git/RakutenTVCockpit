@@ -7,5 +7,5 @@ screen:
     - include:
         file: "screenpart_PRSDownloadProgressBody"
         position: "0,0"
-        width: "$screen_width"
-        height: "$screen_height"
+        width: "620"
+        height: "200"

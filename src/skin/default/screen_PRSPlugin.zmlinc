@@ -8,8 +8,3 @@ screen:
         width: "$screen_width"
         height: "$screen_height"
         content: "screenpart_PRSPluginBody"
-    - include:
-        file: "screenpart_PRSPluginOverlayBody"
-        position: "0,0"
-        width: "$screen_width"
-        height: "$screen_height"

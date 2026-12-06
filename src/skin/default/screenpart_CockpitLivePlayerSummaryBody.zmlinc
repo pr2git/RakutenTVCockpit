@@ -1,11 +1,13 @@
 # the content of the screen CockpitLivePlayerSummary
+# rows: the title | the progress bar with its frame | the end time and the remaining time (70 of a height of 240)
 - param: {name: "width"}
 - param: {name: "height"}
 - table:
-    width: "$width"
+    width: "$width-4"
     height: "$height"
     columns: ["*"]
-    rows: ["*"]
+    rows: [130, 20, "*"]
+    spacing: "0,10"
     body:
       - row:
           - cell:
@@ -22,8 +24,9 @@
                       - convert:
                           type: "EventName"
                           text: "Name"
-                    position: "0,0"
-                    size: "$width-4,130"
+      - row:
+          - cell:
+              children:
                 - widget:
                     borderColor: "FdLcdAmber"
                     borderWidth: "2"
@@ -36,8 +39,9 @@
                       - convert:
                           type: "EventTime"
                           text: "Progress"
-                    position: "0,140"
-                    size: "$width-4,20"
+      - row:
+          - cell:
+              children:
                 - widget:
                     font: "$F_bigger"
                     halign: "left"
@@ -52,8 +56,7 @@
                       - convert:
                           type: "ClockToText"
                           text: "Format:>%H:%M"
-                    position: "0,$height-70"
-                    size: "198,70"
+                    size: "198,e"
                 - widget:
                     font: "$F_bigger"
                     halign: "right"
@@ -68,5 +71,5 @@
                       - convert:
                           type: "RemainingToText"
                           text: "VFDOnlyMinutes"
-                    position: "198,$height-70"
-                    size: "($width-4)-198,70"
+                    position: "198,0"
+                    size: "e-198,e"
