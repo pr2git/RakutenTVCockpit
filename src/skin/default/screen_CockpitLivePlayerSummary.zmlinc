@@ -8,11 +8,11 @@ screen:
     - include:
         file: "screenpart_LCDBackground"
         position: "0,0"
-        width: "$screen_width"
-        height: "$screen_height"
+        width: "$width"
+        height: "$height"
         imagepath: "~/../images"
     - include:
         file: "screenpart_CockpitLivePlayerSummaryBody"
         position: "0,0"
-        width: "$screen_width"
-        height: "$screen_height"
+        width: "$width"
+        height: "$height"

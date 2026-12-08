@@ -8,5 +8,5 @@ screen:
     - include:
         file: "screenpart_ScreenPVRStateBody"
         position: "0,0"
-        width: "$screen_width"
-        height: "$screen_height"
+        width: "$width"
+        height: "$height"

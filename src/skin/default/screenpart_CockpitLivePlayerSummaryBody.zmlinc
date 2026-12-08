@@ -42,34 +42,42 @@
       - row:
           - cell:
               children:
-                - widget:
-                    font: "$F_bigger"
-                    halign: "left"
-                    render: "Label"
-                    source: "session.Event_Now"
-                    transparent: "1"
-                    valign: "center"
-                    children:
-                      - convert:
-                          type: "EventTime"
-                          text: "EndTime"
-                      - convert:
-                          type: "ClockToText"
-                          text: "Format:>%H:%M"
-                    size: "198,e"
-                - widget:
-                    font: "$F_bigger"
-                    halign: "right"
-                    render: "Label"
-                    source: "session.Event_Now"
-                    transparent: "1"
-                    valign: "center"
-                    children:
-                      - convert:
-                          type: "EventTime"
-                          text: "Remaining"
-                      - convert:
-                          type: "RemainingToText"
-                          text: "VFDOnlyMinutes"
-                    position: "198,0"
-                    size: "e-198,e"
+                - table:
+                    columns: [198, "*"]
+                    rows: ["*"]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "$F_bigger"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "session.Event_Now"
+                                    transparent: "1"
+                                    size: "e,e"
+                                    valign: "center"
+                                    children:
+                                      - convert:
+                                          type: "EventTime"
+                                          text: "EndTime"
+                                      - convert:
+                                          type: "ClockToText"
+                                          text: "Format:>%H:%M"
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "$F_bigger"
+                                    halign: "right"
+                                    render: "Label"
+                                    source: "session.Event_Now"
+                                    transparent: "1"
+                                    size: "e,e"
+                                    valign: "center"
+                                    children:
+                                      - convert:
+                                          type: "EventTime"
+                                          text: "Remaining"
+                                      - convert:
+                                          type: "RemainingToText"
+                                          text: "VFDOnlyMinutes"

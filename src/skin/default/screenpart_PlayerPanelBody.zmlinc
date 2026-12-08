@@ -17,78 +17,121 @@
 
 # columns: the state of the player and the margin | title, times, progress | gap | vertical line | end time
 # rows: the line of times and icons (with the horizontal line under it) | the main area
+# the frame: the panel, 2 px under the top of the body
+- table:
+    width: 1839
+    height: 186
+    columns: ["*"]
+    rows: ["*"]
+    padding: "0,0,2,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_container_high"
+                    cornerRadius: "$radius_window"
+                    zPosition: "-11"
+# the surface in it, right of the place of the player's icon, 2 px from the right edge of the frame
+- table:
+    width: 1839
+    height: 184
+    columns: ["*"]
+    rows: ["*"]
+    padding: "332,2,4,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface"
+                    cornerRadius: "$radius_window_inner"
+                    zPosition: "-10"
+# the horizontal line under the line of times and icons
+- table:
+    width: 1839
+    height: 184
+    columns: [1485]
+    rows: [2]
+    padding: "342,0,55,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_container_highest"
+                    zPosition: "-9"
+# columns: the state of the player and the margin | title, times, progress | gap | vertical line | end time
+# rows: 4 px of the frame | the line of times and icons | the horizontal line | the main area
 - table:
     width: 1839
     height: 184
     columns: [362, 1170, 60, 2, "*"]
-    rows: [57, 127]
+    rows: [4, 51, 2, 127]
     body:
-      # the line at the top: the times, at the left over the progress, the record indicator after them; the audio, codec and
-      # resolution icons at the end of the line
       - row:
+          # the state of the player: on the frame, left of the surface
           - cell:
-              rowspan: 2
+              rowspan: 4
               children:
-                # the frame: the panel, and in it the surface, right of the place of the player's icon
-                - eLabel:
-                    backgroundColor: "md_surface_container_high"
-                    cornerRadius: "$radius_window"
-                    position: "0,2"
-                    size: "1839,184"
-                    zPosition: "-11"
-                - eLabel:
-                    backgroundColor: "md_surface"
-                    cornerRadius: "$radius_window_inner"
-                    position: "332,4"
-                    size: "1505,180"
-                    zPosition: "-10"
-                # the horizontal line under the line of times and icons
-                - eLabel:
-                    backgroundColor: "md_surface_container_highest"
-                    position: "342,55"
-                    size: "1485,2"
-                    zPosition: "-9"
-                # the state of the player: on the frame, left of the surface
-                - include:
-                    file: "$icon_part"
-                    position: "0,4"
-                    width: 332
-                    height: 180
+                - table:
+                    columns: [332]
+                    rows: [180]
+                    padding: "0,0,4,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - include:
+                                    file: "$icon_part"
+                                    position: "0,0"
+                                    width: 332
+                                    height: 180
+          - cell:
+              colspan: 4
+      - row:
+          # the line at the top: the times, at the left over the progress, the record indicator after them; the audio, codec and
+          # resolution icons at the end of the line
           - cell:
               children:
                 - include:
                     file: "$times_part"
-                    position: "0,4"
+                    position: "0,0"
                     width: 440
                     height: 51
-                - widget:
-                    pixmap: "icons/rec2.png"
-                    position: "462,20"
-                    render: "Pixmap"
-                    size: "49,22"
-                    source: "session.RecordState"
-                    zPosition: "2"
-                    children:
-                      - convert:
-                          type: "ConditionalShowHide"
-                          text: "Blink,4000,1000"
-          - cell:
-              colspan: 3
-              children:
                 - table:
-                    position: "e-272,4"
-                    width: 255
-                    height: 51
-                    columns: [95, 80, 80]
-                    rows: ["*"]
+                    columns: [49]
+                    rows: [22]
+                    padding: "462,0,16,0"
                     body:
                       - row:
                           - cell:
                               children:
                                 - widget:
+                                    pixmap: "icons/rec2.png"
+                                    render: "Pixmap"
+                                    size: "e,e"
+                                    source: "session.RecordState"
+                                    zPosition: "2"
+                                    children:
+                                      - convert:
+                                          type: "ConditionalShowHide"
+                                          text: "Blink,4000,1000"
+          - cell:
+              colspan: 3
+              children:
+                - table:
+                    columns: [95, 80, 80]
+                    rows: ["*"]
+                    padding: "35,0"
+                    body:
+                      - row:
+                          - cell:
+                              valign: "center"
+                              children:
+                                - widget:
                                     alphatest: "blend"
                                     path: "icons/audioicon"
-                                    position: "0,center"
                                     render: "AudioIcon"
                                     size: "85,50"
                                     source: "session.CurrentService"
@@ -99,10 +142,10 @@
                                           text: "AudioIcon"
                           # the video codec: the one of the three that applies is shown
                           - cell:
+                              valign: "center"
                               children:
                                 - widget:
                                     pixmap: "icons/videoicon/mpeg2.png"
-                                    position: "0,center"
                                     render: "Pixmap"
                                     size: "e,40"
                                     source: "session.CurrentService"
@@ -115,7 +158,6 @@
                                           type: "ConditionalShowHide"
                                 - widget:
                                     pixmap: "icons/videoicon/h264.png"
-                                    position: "0,center"
                                     render: "Pixmap"
                                     size: "e,40"
                                     source: "session.CurrentService"
@@ -128,7 +170,6 @@
                                           type: "ConditionalShowHide"
                                 - widget:
                                     pixmap: "icons/videoicon/h265.png"
-                                    position: "0,center"
                                     render: "Pixmap"
                                     size: "e,40"
                                     source: "session.CurrentService"
@@ -141,10 +182,10 @@
                                           type: "ConditionalShowHide"
                           # the resolution: the one that applies is shown
                           - cell:
+                              valign: "center"
                               children:
                                 - widget:
                                     pixmap: "icons/videoicon/480.png"
-                                    position: "0,center"
                                     render: "Pixmap"
                                     size: "e,40"
                                     source: "session.CurrentService"
@@ -157,7 +198,6 @@
                                           type: "ConditionalShowHide"
                                 - widget:
                                     pixmap: "icons/videoicon/576.png"
-                                    position: "0,center"
                                     render: "Pixmap"
                                     size: "e,40"
                                     source: "session.CurrentService"
@@ -170,7 +210,6 @@
                                           type: "ConditionalShowHide"
                                 - widget:
                                     pixmap: "icons/videoicon/720.png"
-                                    position: "0,center"
                                     render: "Pixmap"
                                     size: "e,40"
                                     source: "session.CurrentService"
@@ -183,7 +222,6 @@
                                           type: "ConditionalShowHide"
                                 - widget:
                                     pixmap: "icons/videoicon/1080.png"
-                                    position: "0,center"
                                     render: "Pixmap"
                                     size: "e,40"
                                     source: "session.CurrentService"
@@ -196,7 +234,6 @@
                                           type: "ConditionalShowHide"
                                 - widget:
                                     pixmap: "icons/videoicon/4k.png"
-                                    position: "0,center"
                                     render: "Pixmap"
                                     size: "e,40"
                                     source: "session.CurrentService"
@@ -207,6 +244,9 @@
                                           text: "Is4K"
                                       - convert:
                                           type: "ConditionalShowHide"
+      - row:
+          - cell:
+              colspan: 4
       # the main area
       - row:
           # the main column: the title, the progress under it
@@ -225,10 +265,10 @@
           - cell: {}
           # the vertical line
           - cell:
+              valign: "center"
               children:
                 - eLabel:
                     backgroundColor: "md_surface_container_highest"
-                    position: "0,center"
                     size: "e,100"
                     zPosition: "-9"
           # the right column: the end time, centered between the vertical line and the edge of the surface (2 px before the end)

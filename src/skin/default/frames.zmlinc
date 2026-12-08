@@ -184,7 +184,7 @@
     name: "window_full_body_height"
     value: "$window_full_height-$window_full_trim_y"
 
-# dialog: the size is the one of the screen (dialog_width, dialog_height of its include), so the body is
+# dialog: the size is the one of the screen (the width and height that it passes to the part), so the body is
 # given as an origin and as the amounts it is smaller than the dialog
 - global:
     name: "window_dialog_padding_x"

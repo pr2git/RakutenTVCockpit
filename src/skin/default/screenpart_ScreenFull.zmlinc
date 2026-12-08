@@ -5,8 +5,8 @@ screen:
   name: "ScreenFull"
   children:
     - param: {name: "content"}
-    - param: {name: "width", default: "$screen_width"}
-    - param: {name: "height", default: "$screen_height"}
+    - param: {name: "width"}
+    - param: {name: "height"}
     - include:
         file: "screenpart_Window"
         position: "center"
