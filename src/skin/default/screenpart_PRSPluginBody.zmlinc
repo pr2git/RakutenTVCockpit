@@ -171,3 +171,11 @@
                                     transparent: "0"
                                     valign: "center"
                                     zPosition: "10"
+# the backdrop of the window over the whole body
+- ePixmap:
+    cornerRadius: "$radius_window_inner"
+    pixmap: "~/../images/backdrop.jpg"
+    position: "0,0"
+    scale: "scale"
+    size: "$width,$height"
+    zPosition: "-2"

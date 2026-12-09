@@ -92,7 +92,7 @@
 		</widget>
 		<widget alphatest="blend" font="Roboto;30" halign="right" position="890,920" render="Label" size="1000,50" source="updated" transparent="1" valign="center" zPosition="5"/>
 		<widget backgroundColor="md_surface_container_lowest" font="Roboto;34" halign="center" name="loading" position="951,512" size="800,60" transparent="0" valign="center" zPosition="10"/>
-		<ePixmap cornerRadius="14" pixmap="~/../images/backdrop.jpg" position="6,76" scale="scale" size="1908,927" zPosition="-2"/>
+		<ePixmap cornerRadius="14" pixmap="~/../images/backdrop.jpg" position="30,90" scale="scale" size="1860,909" zPosition="-2"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="PRSDownloadProgress" position="60,60" resolution="1920,1080" size="620,200">
 		<eLabel alphatest="blend" backgroundColor="md_surface" cornerRadius="8" position="0,0" size="620,200" widgetBorderColor="md_surface_container_high" widgetBorderWidth="2" zPosition="-1"/>
