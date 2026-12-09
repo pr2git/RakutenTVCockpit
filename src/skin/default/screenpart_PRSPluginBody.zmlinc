@@ -6,6 +6,7 @@
 - table:
     width: "$width"
     height: "$height"
+    padding: "24,24,24,14"
     columns: ["*", 472, 560]
     rows: [98, 679, "*"]
     spacing: "45,15"
@@ -33,7 +34,7 @@
                                     position: "0,0"
                                     render: "Listbox"
                                     scrollbarMode: "showNever"
-                                    size: "e,($height-30)/$list_item_height*$list_item_height"
+                                    size: "e,($height-38-30)/$list_item_height*$list_item_height"
                                     source: "feedlist"
                                     zPosition: "5"
                                     children:
@@ -41,7 +42,7 @@
                                           # the list is as wide as its column: the body without the poster, the description and the two gaps
                                           file: "screenpart_PRSList"
                                           position: "0,0"
-                                          width: "$width-472-560-2*45"
+                                          width: "$width-48-472-560-2*45"
                                           height: "$list_item_height"
                       - row:
                           - cell:
@@ -121,61 +122,62 @@
               colspan: 2
               children:
                 - table:
-                    columns: ["*", 1000]
+                    columns: ["*"]
                     rows: [50]
                     padding: "0,0,23,0"
                     body:
                       - row:
-                          - cell: {}
                           - cell:
+                              halign: right
                               children:
                                 - widget:
                                     alphatest: "blend"
                                     font: "$md_body_large"
                                     halign: "right"
                                     render: "Label"
-                                    size: "e,e"
+                                    size: "1000,e"
                                     source: "updated"
                                     transparent: "1"
                                     valign: "center"
                                     zPosition: "5"
 # the message while loading: centered in the width of the poster and the description, in the height of the poster
-# (below the row of the title, which is 98 + 15 px high: the poster starts at 113)
+# (below the row of the title, which is 98 + 15 px high: the poster starts at 113, 24 of the padding included)
 - table:
     width: "$width"
     height: "$height"
-    columns: ["*", 1077]
+    columns: [1077]
     rows: [679]
-    padding: "0,0,113,0"
+    padding: "$width-1101,24,137,14"
     body:
       - row:
-          - cell: {}
+          - cell:
+              halign: center
+              valign: center
+              children:
+                - widget:
+                    backgroundColor: "md_surface_container_lowest"
+                    font: "$md_title_large"
+                    halign: "center"
+                    name: "loading"
+                    size: "800,60"
+                    transparent: "0"
+                    valign: "center"
+                    zPosition: "10"
+# the backdrop of the window: over the whole surface of the window, the gap between the window and the body included, except for
+# 10 px under the header and over the footer
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    padding: "0,0,10,10"
+    body:
+      - row:
           - cell:
               children:
-                - table:
-                    columns: ["*", 800, "*"]
-                    rows: ["*", 60, "*"]
-                    body:
-                      - row:
-                          - cell: {}
-                      - row:
-                          - cell: {}
-                          - cell:
-                              children:
-                                - widget:
-                                    backgroundColor: "md_surface_container_lowest"
-                                    font: "$md_title_large"
-                                    halign: "center"
-                                    name: "loading"
-                                    size: "e,e"
-                                    transparent: "0"
-                                    valign: "center"
-                                    zPosition: "10"
-# the backdrop of the window over the whole body
-- ePixmap:
-    cornerRadius: "$radius_window_inner"
-    pixmap: "~/../images/backdrop.jpg"
-    position: "0,0"
-    scale: "scale"
-    size: "$width,$height"
-    zPosition: "-2"
+                - ePixmap:
+                    cornerRadius: "$radius_window_inner"
+                    pixmap: "~/../images/backdrop.jpg"
+                    scale: "scale"
+                    size: "e,e"
+                    zPosition: "-2"

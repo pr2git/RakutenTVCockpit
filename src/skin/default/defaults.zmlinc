@@ -20,6 +20,12 @@
             resolution: "1920,1080"
             backgroundColor: "md_transparent"
 
+      # A screen fills the output: the position "fill" does not have to be written in every screen. A screen that places itself says
+      # its position and its size.
+      - screen:
+          if name:
+            position: "fill"
+
       # What a list does not set itself comes from the active system skin, so the lists of the plugins would look different
       # with every skin but MaterialSkinCockpit. They get the look of MaterialSkinCockpit here instead:
       #  - the selected entry is drawn by the list (backgroundColorSelected, itemCornerRadiusSelected): the system skin's
