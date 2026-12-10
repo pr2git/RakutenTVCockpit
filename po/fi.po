@@ -1,14 +1,13 @@
-# Finnish translation for PlutoTV.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
+# Finnish translation for RakutenTVCockpit.
+# This file is distributed under the same license as the RakutenTVCockpit package.
 #
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-24 11:02+0200\n"
-"PO-Revision-Date: 2026-12-03 19:23+0200\n"
+"POT-Creation-Date: 2026-12-10 07:06+0200\n"
+"PO-Revision-Date: 2026-12-10 08:06+0200\n"
 "Last-Translator: Orlandox\n"
 "Language-Team: Orlandox\n"
 "Language: fi\n"
@@ -42,12 +41,6 @@ msgstr "Haluatko jatkaa toistoa kohdasta: %d:%02d:%02d?"
 msgid "End"
 msgstr "Loppu"
 
-msgid "Local"
-msgstr "Paikallinen"
-
-msgid "%d hours"
-msgstr "%d tuntia"
-
 msgid "service name"
 msgstr "kanavan nimi"
 
@@ -56,12 +49,6 @@ msgstr "kanavan referenssi"
 
 msgid "None"
 msgstr "Ei mitään"
-
-msgid "Stitcher"
-msgstr "Stitcher"
-
-msgid "JMP2"
-msgstr "JMP2"
 
 msgid "Yes"
 msgstr "Kyllä"
@@ -819,17 +806,20 @@ msgstr "Sambia"
 msgid "Zimbabwe"
 msgstr "Zimbabwe"
 
-msgid "PlutoTVCockpit"
-msgstr "PlutoTVCockpit"
+msgid "Select directory"
+msgstr "Valitse hakemisto"
 
-msgid "View video on demand and download a bouquet of live tv channels"
-msgstr "Katso tilaus-TV:tä ja lataa LiveTV-kanavien suosikkilista"
+msgid "RakutenTVCockpit"
+msgstr "RakutenTVCockpit"
 
-msgid "Download PlutoTV bouquets, picons and EPG"
-msgstr "Lataa PlutoTV-suosikkilistat, kanavalogot ja EPG"
+msgid "Live-TV Bouquet Management"
+msgstr "Live-TV -suosikkilistojen hallinta"
 
-msgid "Silently download PlutoTV"
-msgstr "Lataa PlutoTV hiljaisesti"
+msgid "Download Rakuten TV bouquet and picons"
+msgstr "Lataa Rakuten TV:n suosikkilistat ja kanavalogot"
+
+msgid "Silently download Rakuten TV"
+msgstr "Lataa Rakuten TV hiljaisesti"
 
 msgid "%s has been updated. Restart Enigma2 now to use the new version?"
 msgstr "%s on päivitetty. Käynnistetäänkö Enigma2 uudelleen nyt uuden version käyttöönottamiseksi?"
@@ -837,77 +827,14 @@ msgstr "%s on päivitetty. Käynnistetäänkö Enigma2 uudelleen nyt uuden versi
 msgid "A newer %s package is available. Do you want to install it now?"
 msgstr "Uudempi %s-paketti on saatavilla. Haluatko asentaa sen nyt?"
 
-msgid "Remove picons"
-msgstr "Poista kanavalogot"
+msgid "Do you want to resume this playback?"
+msgstr "Haluatko jatkaa tätä toistoa?"
 
-msgid "PlutoTV Setup Actions"
-msgstr "PlutoTV:n asetukset"
+msgid "Resume position at %s"
+msgstr "Jatka paikasta %s"
 
-msgid "Remove Live-TV Bouquet"
-msgstr "Poista LiveTV-suosikkilista"
-
-msgid "PlutoTV Setup"
-msgstr "PlutoTV:n asetukset"
-
-msgid "VoD country"
-msgstr "Tilaus-TV:n (VOD) maa"
-
-msgid "Select the country that the VoD list will be created for."
-msgstr "Valitse maa, jolle Tilaus-TV (VoD) -lista luodaan."
-
-msgid "Live-TV bouquet %s"
-msgstr "LiveTV-suosikkilista %s"
-
-msgid "Country for which Live-TV bouquet %s will be created."
-msgstr "Maa, jolle LiveTV-suosikkilista %s luodaan."
-
-msgid "Stream proxy"
-msgstr "Striimipalvelin"
-
-msgid "Play and record through StreamProxyCockpit, which looks the stream address up when a channel is played and keeps the ad breaks of the streams from disturbing playback and recordings. Off: the bouquet holds the addresses of the stream source below. The bouquet of each setting is kept, so changing it switches between them; one that doesn't exist yet, or is older than 5 hours, is generated."
-msgstr "Toista ja tallenna StreamProxyCockpitin kautta, joka etsii striimin osoitteen kanavaa toistettaessa ja estää striimien mainoskatkoja häiritsemästä toistoa ja tallennuksia. Pois päältä: suosikkilista sisältää alla olevan striimilähteen osoitteet. Kunkin asetuksen suosikkilista säilytetään, joten sen muuttaminen vaihtaa niiden välillä; sellainen, jota ei vielä ole olemassa tai joka on yli 5 tuntia vanha, luodaan."
-
-msgid "Record VoD while playing"
-msgstr "Tallenna VoD-sisältöä toiston aikana"
-
-msgid "Record a VoD title to a file in your movie directory while it plays and play the file, so that skipping and rewinding work all over the title. Press Record to keep it: the recording then goes on to the end of the title when you leave the player. Otherwise the file is deleted when you leave the player. Off, or if the recording can't be started: the stream is played, which can only be rewound about two minutes and not skipped ahead in."
-msgstr "VoD-sisältö voidaan tallentaa tiedostoksi elokuvahakemistoon toiston aikana. Kun tiedostoa toistetaan, siinä voi kelata eteen- ja taaksepäin koko sisällön mitalta. Valitse ”Tallenna” säilyttääksesi sisällön – tällöin tallennus jatkuu sisällön loppuun saakka, vaikka poistuisit toistotilasta. Muussa tapauksessa tiedosto poistetaan, kun poistut toistotilasta. Jos tallennusta ei aloiteta (tai sitä ei voida aloittaa), sisältö toistetaan striiminä; tällöin sitä voi kelata taaksepäin vain noin kaksi minuuttia, eikä eteenpäin kelaaminen ole mahdollista."
-
-msgid "Stream source"
-msgstr "Striimin lähde"
-
-msgid "Where the streams come from, with and without the stream proxy. Stitcher is the native Pluto server with a token of its own, JMP2 the jmp2.uk redirect. The bouquet is generated again when this is changed."
-msgstr "Mistä striimit tulevat, striimiproxyn kanssa ja ilman. Stitcher on Pluton natiivipalvelin omalla tokenilla, JMP2 jmp2.uk-uudelleenohjaus. Suosikkilista luodaan uudelleen, kun tätä muutetaan."
-
-msgid "Guide duration"
-msgstr "Oppaan kesto"
-
-msgid "How many hours of programme guide are fetched. Pluto has about 28 hours of it; a longer guide is more data to download and import, so the update takes longer. It applies to the next update."
-msgstr "Kuinka monta tuntia ohjelmaopasta noudetaan? Plutolla on sitä noin 28 tuntia; pidempi ohjelmaopas vaatii enemmän ladattavaa ja tuotavaa dataa, joten päivitys kestää kauemmin. Se koskee seuraavaa päivitystä."
-
-msgid "Picon type"
-msgstr "Kanavalogojen tyyppi"
-
-msgid "Using service name picons means they will continue to work even if the service reference changes. Also, they can be shared between channels of the same name that don't have the same service references."
-msgstr "Kanavan nimisten (SNP) kanavalogojen käyttö tarkoittaa, että ne toimivat edelleen, vaikka kanavan referenssi muuttuisi. Niitä voidaan myös jakaa samannimisten kanavien kesken, joilla ei ole samoja kanavien referenssejä."
-
-msgid "Automatic update check"
-msgstr "Automaattinen päivitysten tarkistus"
-
-msgid "Automatically check for a newer package update when the plugin GUI is opened."
-msgstr "Tarkista automaattisesti uudemmat pakettipäivitykset, kun lisäosan graafinen käyttöliittymä avataan."
-
-msgid "Data location"
-msgstr "Tietojen sijainti"
-
-msgid "Location the config data are stored in."
-msgstr "Sijainti, johon määritystiedot tallennetaan."
-
-msgid "Log level"
-msgstr "Lokitaso"
-
-msgid "Select the level for debug logging."
-msgstr "Valitse debug-lokituksen taso."
+msgid "Channel Categories"
+msgstr "Kanavakategoriat"
 
 msgid "Loading data... Please wait"
 msgstr "Ladataan dataa... odota"
@@ -924,17 +851,14 @@ msgstr "IMDB-haku"
 msgid "MENU"
 msgstr "MENU"
 
-msgid "Change country"
-msgstr "Vaihda maa"
-
 msgid "Go forward one level including starting playback"
 msgstr "Siirry yksi taso eteenpäin, mukaan lukien toiston aloittaminen"
 
 msgid "Go back one level including exiting"
 msgstr "Siirry yksi taso taaksepäin, mukaan lukien poistuminen"
 
-msgid "Create or update PlutoTV live bouquets"
-msgstr "Luo tai päivitä PlutoTV Live -suosikkilistat"
+msgid "Create or update Rakuten TV live bouquets"
+msgstr "Luo tai päivitä RakutenTV:n Live-suosikkilistat"
 
 msgid "Go back one level"
 msgstr "Siirry yksi taso taaksepäin"
@@ -951,44 +875,11 @@ msgstr "The Movie Database"
 msgid "the Internet Movie Database"
 msgstr "the Internet Movie Database"
 
-msgid "Load the VoD list of another country"
-msgstr "Lataa toisen maan VoD-lista"
+msgid "Rakuten TV"
+msgstr "Rakuten TV"
 
-msgid "Switch between the category view and the list of all movies"
-msgstr "Vaihda luokkanäkymän ja kaikkien elokuvien luettelon välillä"
-
-msgid "VOD Menu"
-msgstr "VOD-Menu"
-
-msgid "PlutoTV"
-msgstr "PlutoTV"
-
-msgid "min"
-msgstr "min"
-
-msgid "There is no data for %s. It may be caused by geo-blocking, or Pluto TV may not be available in your country."
-msgstr "Kohteesta %s ei ole tietoja. Tämä voi johtua geoblokkaauksesta, tai Pluto TV ei ehkä ole saatavilla maassasi."
-
-msgid "Category view"
-msgstr "Luokkanäkymä"
-
-msgid "Movie view"
-msgstr "Elokuvanäkymä"
-
-msgid "All movies"
-msgstr "Kaikki elokuvat"
-
-msgid "Episode"
-msgstr "Jakso"
-
-msgid "Season"
-msgstr "Kausi"
-
-msgid "Seasons"
-msgstr "Kaudet"
-
-msgid "Buffering stream..."
-msgstr "Striimiä puskuroidaan..."
+msgid "There is no data for %s. It may be caused by geo-blocking, or Rakuten TV may not be available in your region."
+msgstr "Kohteelle %s ei löytynyt tietoja. Tämä voi johtua maarajoituksista, tai Rakuten TV ei välttämättä ole saatavilla alueellasi."
 
 msgid "All"
 msgstr "Kaikki"
@@ -997,13 +888,13 @@ msgid "Select a Live-TV bouquet to update"
 msgstr "Valitse päivitettävä live-TV- suosikkilista"
 
 msgid ""
-"The Pluto TV bouquets for %s in your channel list have been updated.\n"
+"The Rakuten TV bouquets for %s in your channel list have been updated.\n"
 "\n"
 "They will now be rebuilt automatically every 5 hours."
 msgstr ""
-"Kanavaluettelosi %s:n Pluto TV -suosikkilistat on päivitetty.\n"
+"Kanavaluettelosi Rakuten TV -suosikkilistat alueelle %s on päivitetty.\n"
 "\n"
-"Ne luodaan nyt uudelleen automaattisesti 5 tunnin välein."
+"Ne päivitetään jatkossa automaattisesti 5 tunnin välein."
 
 msgid "Update Live-TV Bouquet"
 msgstr "Päivitä Live-TV -suosikkilista"
@@ -1016,12 +907,6 @@ msgstr "Live-TV -suosikkilista on päivitettävä. Paina VIHREÄÄ."
 
 msgid "Create Live-TV Bouquet"
 msgstr "Luo Live-TV -suosikkilista"
-
-msgid "VOD Country Selection"
-msgstr "VOD-maan valinta"
-
-msgid "Temporarily switch the VoD list to another country"
-msgstr "Vaihda VoD-lista väliaikaisesti toiseen maahan"
 
 msgid "A silent download is in progress."
 msgstr "Hiljainen lataus käynnissä."
@@ -1044,56 +929,86 @@ msgstr "Käsitellään tietoja..."
 msgid "Waiting for Channel: "
 msgstr "Odotetaan kanavaa: "
 
-msgid "Other"
-msgstr "Muu"
+msgid "EPGImport plugin not found - please install it to get EPG data for Rakuten TV."
+msgstr "EPGImport-lisäosaa ei löydy – asenna se saadaksesi Rakuten TV:n EPG-tiedot."
 
 msgid "The download is in progress. Exit now?"
 msgstr "Lataus käynnissä. Poistutaanko nyt?"
 
-msgid "PlutoTV updating"
-msgstr "PlutoTV:n päivitys"
+msgid "Rakuten TV updating"
+msgstr "Päivitetään Rakuten TV:tä"
 
 msgid "Please wait..."
 msgstr "Odota..."
 
-msgid "Updating: Pluto TV %s"
-msgstr "Päivitetään: PlutoTV %s"
+msgid "Updating: Rakuten TV %s"
+msgstr "Päivitetään: Rakuten TV %s"
 
-msgid "Pluto TV refused the request for %s (HTTP %s). It may be geo-blocked."
-msgstr "Pluto TV hylkäsi pyynnön kohteelle %s (HTTP %s). Se saattaa olla geoblokattu."
+msgid "Rakuten TV refused the request for %s (HTTP %s). It may be geo-blocked."
+msgstr "Rakuten TV hylkäsi pyynnön kohteelle %s (HTTP %s). Kyseessä voi olla maantieteellinen rajoitus."
 
-msgid "Pluto TV could not be reached for %s%s. Try again later."
-msgstr "Pluto TV:hen ei saatu yhteyttä %s%s. Yritä myöhemmin uudelleen."
+msgid "Rakuten TV could not be reached for %s%s. Try again later."
+msgstr "Rakuten TV:hen %s%s ei saatu yhteyttä . Yritä myöhemmin uudelleen."
 
-msgid "Pluto TV lists channels for %s, but the selected source has no stream address for them. Try another source."
-msgstr "Pluto TV listaa kanavia kohteelle %s, mutta valitulla lähteellä ei ole niille striimi-osoitetta. Kokeile toista lähdettä."
+msgid "Rakuten TV lists channels for %s, but no stream address could be resolved for any of them. The streams may be geo-blocked or unavailable."
+msgstr "Rakuten TV luettelee kanavia kohteelle %s, mutta yhdellekään niistä ei löytynyt striimi-osoitetta. Striimit saattavat olla maantieteellisesti rajoitettuja tai poissa käytöstä."
 
-msgid "Pluto TV has no channels for %s. It may not be available in your country."
-msgstr "Pluto TV:llä ei ole kanavia kohteelle %s. Se ei välttämättä ole saatavilla maassasi."
+msgid "Rakuten TV has no channels for %s. It may not be available in your region."
+msgstr "Rakuten TV:ssä ei ole kanavia kohteelle %s. Se ei ehkä ole saatavilla alueellasi."
 
-msgid "Do you want to resume this playback?"
-msgstr "Haluatko jatkaa tätä toistoa?"
+msgid "Remove picons"
+msgstr "Poista kanavalogot"
 
-msgid "Resume position at %s"
-msgstr "Jatka paikasta %s"
+msgid "Rakuten TV Setup Actions"
+msgstr "Rakuten TV -asetustoiminnot"
 
-msgid "Record the movie"
-msgstr "Tallenna elokuva"
+msgid "Remove Live-TV Bouquet"
+msgstr "Poista LiveTV-suosikkilista"
 
-msgid "The movie is being recorded."
-msgstr "Elokuvaa tallennetaan."
+msgid "Rakuten TV Setup"
+msgstr "Rakuten TV:n asetukset"
 
-msgid "The recording goes on when the player is left."
-msgstr "Tallennus jatkuu, kun toistotilasta poistutaan."
+msgid "Region"
+msgstr "Alue"
 
-msgid "The movie is already being recorded."
-msgstr "Elokuvaa ollaan jo tallentamassa."
+msgid "Select the region for the channel list."
+msgstr "Valitse kanavalistan alue."
 
-msgid "Recording"
-msgstr "Tallennetaan"
+msgid "Live-TV bouquet %s"
+msgstr "LiveTV-suosikkilista %s"
+
+msgid "Region for which Live-TV bouquet %s will be created."
+msgstr "Alue, jolle Live-TV-suosikkilista %s luodaan."
+
+msgid "Picon type"
+msgstr "Kanavalogojen tyyppi"
+
+msgid "Using service name picons means they will continue to work even if the service reference changes."
+msgstr "Kanavanimipohjaisten (SNP) kanavalogojen käyttäminen tarkoittaa, että ne toimivat edelleen, vaikka kanavan referenssi muuttuisi."
+
+msgid "Automatic update check"
+msgstr "Automaattinen päivitysten tarkistus"
+
+msgid "Automatically check for a newer package update when the plugin GUI is opened."
+msgstr "Tarkista automaattisesti uudemmat pakettipäivitykset, kun lisäosan graafinen käyttöliittymä avataan."
+
+msgid "Data location"
+msgstr "Tietojen sijainti"
+
+msgid "Location the configuration data are stored in."
+msgstr "Sijainti, johon konfiguraatiotiedot on tallennettu."
+
+msgid "Stream proxy"
+msgstr "Striimipalvelin"
+
+msgid "Play and record through StreamProxyCockpit, which keeps the ad breaks of the streams from disturbing playback and recordings. Off: the bouquet holds the real stream addresses. The bouquet of each setting is kept, so changing it switches between them; one that doesn't exist yet, or is older than 5 hours, is generated."
+msgstr "Toista ja tallenna StreamProxyCockpitin kautta; se estää striimeissä olevia mainoskatkoja häiritsemästä toistoa ja tallennuksia. Ei-asetuksella kanavalista sisältää varsinaiset striimiosoitteet. Kunkin asetuksen mukainen kanavalista säilytetään, joten asetusta vaihtamalla siirrytään vastaavaan listaan. Jos listaa ei vielä ole olemassa tai se on yli 5 tuntia vanha, sellainen luodaan."
+
+msgid "Log level"
+msgstr "Lokitaso"
+
+msgid "Select the level for debug logging."
+msgstr "Valitse debug-lokituksen taso."
 
 msgid "CockpitActions"
 msgstr "Cockpit Toiminnot"
-
-msgid "Select directory"
-msgstr "Valitse hakemisto"
