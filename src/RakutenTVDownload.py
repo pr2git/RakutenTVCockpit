@@ -37,6 +37,7 @@ class RakutenTVDownloadBase(TVDownloadBase):
     TSIDS = TSIDS
 
     FINALIZE_DELAY = 3  # let the reactor paint 100% before the next region resets it to 0%
+    PROVIDER_NAME = "Rakuten TV"   # appended with the region to the name of every channel in the bouquet ("<name>•Rakuten TV DE"): the Providers list files them under it
     SILENT_IN_PROGRESS_TEXT = _("A silent download is in progress.")
     WAITING_FOR_OTHER_TEXT = _("Waiting for the update of another plugin...")
     PICONS_LABEL = _("picons")
@@ -69,6 +70,9 @@ class RakutenTVDownloadBase(TVDownloadBase):
         """True if the bouquet gets the lazy addresses StreamProxyCockpit resolves (setting "Stream proxy"), False for
         the addresses of the streams themselves."""
         return config.plugins.rakutentvcockpit.stream_proxy.value
+
+    def _bouquetServiceName(self, ch_name):
+        return f"{ch_name}•{self.PROVIDER_NAME} {self.bouquetCC.upper()}"
 
     def _selectedLocations(self):
         return getselectedregions()
